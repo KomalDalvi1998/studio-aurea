@@ -1,0 +1,271 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * STUDIO AUREA — Design System
+ * Warm cream / charcoal / antique-gold palette, serif display + grotesque body.
+ * All values are semantic tokens. Never hardcode colors in components.
+ */
+
+@theme inline {
+  --font-display: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Cormorant Garamond", ui-serif, serif;
+
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 6px);
+  --radius-2xl: calc(var(--radius) + 12px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-sand: var(--sand);
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --shadow-soft: 0 1px 2px oklch(0.3 0.02 60 / 0.04), 0 8px 24px oklch(0.3 0.02 60 / 0.05);
+  --shadow-lift: 0 18px 44px oklch(0.3 0.02 60 / 0.12);
+}
+
+:root {
+  --radius: 0.25rem;
+
+  --background: oklch(0.986 0.005 90);
+  --foreground: oklch(0.245 0.012 60);
+
+  --cream: oklch(0.972 0.008 88);
+  --sand: oklch(0.945 0.014 80);
+
+  --card: oklch(0.994 0.003 90);
+  --card-foreground: oklch(0.245 0.012 60);
+  --popover: oklch(0.994 0.003 90);
+  --popover-foreground: oklch(0.245 0.012 60);
+
+  --primary: oklch(0.215 0.008 60);
+  --primary-foreground: oklch(0.98 0.006 90);
+
+  --secondary: oklch(0.945 0.014 80);
+  --secondary-foreground: oklch(0.245 0.012 60);
+
+  --muted: oklch(0.955 0.01 85);
+  --muted-foreground: oklch(0.52 0.015 60);
+
+  --accent: oklch(0.665 0.072 68);
+  --accent-foreground: oklch(0.99 0.004 90);
+  --gold: oklch(0.665 0.072 68);
+  --gold-soft: oklch(0.93 0.026 74);
+
+  --ink: oklch(0.235 0.009 60);
+  --ink-foreground: oklch(0.955 0.008 88);
+
+  --destructive: oklch(0.55 0.17 27);
+  --destructive-foreground: oklch(0.99 0.004 90);
+
+  --border: oklch(0.9 0.012 80);
+  --input: oklch(0.895 0.012 80);
+  --ring: oklch(0.665 0.072 68);
+
+  --sidebar: oklch(0.972 0.008 88);
+  --sidebar-foreground: oklch(0.245 0.012 60);
+  --sidebar-primary: oklch(0.215 0.008 60);
+  --sidebar-primary-foreground: oklch(0.98 0.006 90);
+  --sidebar-accent: oklch(0.945 0.014 80);
+  --sidebar-accent-foreground: oklch(0.245 0.012 60);
+  --sidebar-border: oklch(0.9 0.012 80);
+  --sidebar-ring: oklch(0.665 0.072 68);
+}
+
+.dark {
+  --background: oklch(0.2 0.008 60);
+  --foreground: oklch(0.955 0.008 88);
+  --cream: oklch(0.25 0.009 60);
+  --sand: oklch(0.28 0.01 60);
+  --card: oklch(0.245 0.009 60);
+  --card-foreground: oklch(0.955 0.008 88);
+  --popover: oklch(0.245 0.009 60);
+  --popover-foreground: oklch(0.955 0.008 88);
+  --primary: oklch(0.955 0.008 88);
+  --primary-foreground: oklch(0.215 0.008 60);
+  --secondary: oklch(0.28 0.01 60);
+  --secondary-foreground: oklch(0.955 0.008 88);
+  --muted: oklch(0.28 0.01 60);
+  --muted-foreground: oklch(0.72 0.012 70);
+  --accent: oklch(0.7 0.075 68);
+  --accent-foreground: oklch(0.2 0.008 60);
+  --gold: oklch(0.7 0.075 68);
+  --gold-soft: oklch(0.35 0.03 70);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.7 0.075 68);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.005em;
+  }
+
+  ::selection {
+    background: var(--color-gold-soft);
+    color: var(--color-foreground);
+  }
+}
+
+/* ---------- Utilities ---------- */
+
+@utility container-studio {
+  width: 100%;
+  margin-inline: auto;
+  max-width: 80rem;
+  padding-inline: 1.25rem;
+
+  @media (min-width: 768px) {
+    padding-inline: 2rem;
+  }
+  @media (min-width: 1280px) {
+    padding-inline: 2.5rem;
+  }
+}
+
+@utility eyebrow {
+  font-size: 0.6875rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-gold);
+}
+
+@utility gold-rule {
+  display: block;
+  width: 3.5rem;
+  height: 2px;
+  background: var(--color-gold);
+}
+
+/* Scroll reveal */
+@utility reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+
+  &[data-visible="true"] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@utility zoom-frame {
+  overflow: hidden;
+
+  & img {
+    transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+  }
+
+  &:hover img {
+    transform: scale(1.06);
+  }
+}
+
+@utility link-underline {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    height: 1px;
+    width: 100%;
+    background: var(--color-gold);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s ease;
+  }
+
+  &:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+}
+
+@keyframes aurea-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@utility animate-fade-up {
+  animation: aurea-fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
