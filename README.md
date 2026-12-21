@@ -1,190 +1,78 @@
-# Studio Style Guide
+# Studio Aurea
 
-You are a senior UI/UX designer and senior frontend engineer.
+A refined digital experience for an interior design studio, designed to communicate spaces, creativity, and thoughtful craftsmanship through an elegant and cohesive website.
 
-I am uploading the complete design system for an Interior Design Studio website.
+Studio Aurea is a multi-page website project focused on creating a premium visual identity and a consistent browsing experience across studio information, services, projects, editorial content, and client engagement.
 
-IMPORTANT
+## Project Overview
 
-These images are NOT independent pages.
+The goal was to create one unified website rather than a collection of independently designed pages. All pages follow a shared visual language, reusable design system, and consistent component structure.
 
-They belong to ONE website.
+The initial design direction and implementation were developed using Lovable, with a focus on visual consistency, reusable components, and responsive layouts.
 
-Before generating any code, analyze ALL uploaded images together.
+## Pages
 
-Identify:
+The website includes the following 10 initial pages:
 
-• typography
+1. Home
+2. About
+3. Services
+4. Portfolio
+5. Single Portfolio
+6. Our Process
+7. Testimonials
+8. Blog
+9. Single Blog
+10. Contact
 
-• colors
+Two additional pages — Book Consultation and 404 — are planned for a later stage.
 
-• spacing
+## Design System
 
-• layout system
+A shared design system guides the visual and functional experience across the website.
 
-• components
+- Typography and visual hierarchy
+- Colour palette and design tokens
+- Spacing and layout principles
+- Navigation and footer patterns
+- Buttons, forms, and input fields
+- Service, project, blog, and testimonial cards
+- Icons and reusable interface elements
+- Consistent responsive behaviour
 
-• cards
+## Key Features
 
-• forms
+- Sticky navigation
+- Reusable page sections and components
+- Portfolio and project presentation
+- Service and team information
+- Editorial blog layouts
+- Testimonials and FAQs
+- Contact and enquiry forms
+- Newsletter section
+- Mega footer
+- Breadcrumbs and pagination
+- Subtle animations and interaction feedback
 
-• icons
+## Responsive Experience
 
-• buttons
+Designed to adapt across:
 
-• navigation
+- Desktop
+- Tablet
+- Mobile
 
-• footer
+The layouts aim to preserve readability, visual hierarchy, and usability across screen sizes.
 
-• design patterns
+## Technology & Tools
 
-Build ONE reusable design system that is shared across every page.
+To be updated with the final project stack and tools used.
 
-Do NOT recreate each page independently.
+## Project Status
 
-Use reusable components throughout the project.
+The initial 10-page website and shared design system are the current project scope. Book Consultation and 404 pages are planned additions.
 
-The goal is to recreate the uploaded design as closely as possible while keeping the code clean and maintainable.
+## Credits
 
-Website Requirements
+Website concept and implementation developed as a portfolio project using Lovable.
 
-• React
-
-• Tailwind CSS
-
-• Responsive Desktop
-
-• Tablet
-
-• Mobile
-
-• SEO Friendly
-
-• Accessibility compliant
-
-Pages
-
-Home
-
-About
-
-Services
-
-Portfolio
-
-Single Portfolio
-
-Our Process
-
-Testimonials
-
-Blog
-
-Single Blog
-
-Contact
-
-Book Consultation
-
-404
-
-Global Components
-
-Sticky Navbar
-
-Mega Footer
-
-CTA Section
-
-Buttons
-
-Inputs
-
-Forms
-
-Cards
-
-Icons
-
-Newsletter
-
-Pagination
-
-Breadcrumbs
-
-Project Cards
-
-Blog Cards
-
-Service Cards
-
-Testimonials
-
-FAQ
-
-Team Cards
-
-Animations
-
-Add premium subtle animations throughout.
-
-Fade in
-
-Scroll reveal
-
-Hover animations
-
-Image zoom
-
-Button transitions
-
-Smooth scrolling
-
-Loading effects
-
-Animated counters
-
-Accordion animation
-
-Carousel animation
-
-Portfolio filter animation
-
-Performance
-
-Use reusable components.
-
-Lazy load images.
-
-Optimize performance.
-
-Follow best coding practices.
-
-Only use placeholder content where required.
-
-The uploaded images are the source of truth.
-
-Maintain the same visual style across the entire website.
-
-I am uploading the first 10 pages of the website. These establish the complete design system. Two additional pages (Book Consultation and 404) will be uploaded later. Do NOT generate placeholder versions for them yet. Instead, build the design system and these first 10 pages perfectly.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/a3060410-2381-4812-878f-fd3cfaba1c8c).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
