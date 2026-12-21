@@ -1,78 +1,131 @@
-# Studio Aurea
+# Studio Aurea — Interior Design Studio Website
 
-A refined digital experience for an interior design studio, designed to communicate spaces, creativity, and thoughtful craftsmanship through an elegant and cohesive website.
+A premium, editorial-style website concept for **Studio Aurea**, an interior design studio. The website is designed to present the studio's philosophy, showcase residential and commercial projects, explain its design process, and make it easier for prospective clients to enquire.
 
-Studio Aurea is a multi-page website project focused on creating a premium visual identity and a consistent browsing experience across studio information, services, projects, editorial content, and client engagement.
+The experience combines refined typography, warm neutral colours, spacious layouts and immersive interior photography to create a calm, elegant digital presence.
 
 ## Project Overview
 
-The goal was to create one unified website rather than a collection of independently designed pages. All pages follow a shared visual language, reusable design system, and consistent component structure.
+| Detail | Description |
+|---|---|
+| Project | Studio Aurea |
+| Category | Interior Design / Service Business Website |
+| Project Type | Website Design & Frontend |
+| My Role | UI/UX Design and Frontend Development |
+| Design Tool | Figma |
+| Development | React, Tailwind CSS |
+| Status | Website demo |
 
-The initial design direction and implementation were developed using Lovable, with a focus on visual consistency, reusable components, and responsive layouts.
+## Design Direction
 
-## Pages
+The visual identity is inspired by contemporary, understated interior design.
 
-The website includes the following 10 initial pages:
+- **Colour palette:** Warm ivory, soft beige, muted taupe, dark brown and subtle champagne-gold accents.
+- **Typography:** Elegant serif headings paired with clean, readable supporting text.
+- **Layout:** Spacious editorial layouts, balanced columns, clear content hierarchy and generous whitespace.
+- **Imagery:** Large interior photographs featuring warm lighting, natural materials, neutral furnishings and thoughtfully styled spaces.
+- **Components:** Minimal navigation, image-led project cards, service cards, testimonial panels, forms, accordions and clear calls to action.
+- **Overall experience:** Refined, welcoming, professional and easy to navigate.
 
-1. Home
-2. About
-3. Services
-4. Portfolio
-5. Single Portfolio
-6. Our Process
-7. Testimonials
-8. Blog
-9. Single Blog
-10. Contact
+## Website Pages
 
-Two additional pages — Book Consultation and 404 — are planned for a later stage.
+The initial website design covers these 10 pages:
 
-## Design System
+1. **Homepage** — Introduces the studio, showcases featured projects and services, highlights the design process and builds trust through testimonials.
+2. **About** — Presents the studio's philosophy, story, founder and team, along with experience and achievements.
+3. **Services** — Explains the studio's interior design offerings and service approach.
+4. **Portfolio** — Displays residential and commercial projects through an image-led gallery.
+5. **Single Portfolio** — Provides an individual project overview, client brief, design challenge, solution, project details, concept and moodboard.
+6. **Our Process** — Explains the journey from the initial consultation and research to design development, execution and final handover. Includes FAQs.
+7. **Testimonials** — Highlights client experiences and feedback.
+8. **Blog** — Presents interior design articles, categories, search, popular posts and pagination.
+9. **Single Blog** — Displays a detailed article with structured content, imagery, author information and related content.
+10. **Contact** — Provides an enquiry form and studio contact information.
 
-A shared design system guides the visual and functional experience across the website.
+*Book Consultation and 404 are planned as additional pages and are not included in this initial release.*
 
-- Typography and visual hierarchy
-- Colour palette and design tokens
-- Spacing and layout principles
-- Navigation and footer patterns
-- Buttons, forms, and input fields
-- Service, project, blog, and testimonial cards
-- Icons and reusable interface elements
-- Consistent responsive behaviour
+## Key Website Elements
 
-## Key Features
+- Consistent navigation across pages.
+- Large photographic hero sections.
+- Residential and commercial project galleries.
+- Service and project cards.
+- Individual project detail layouts.
+- Step-by-step design process presentation.
+- Client testimonials and trust-building sections.
+- Blog listing and article layouts.
+- FAQ accordions.
+- Contact and enquiry form UI.
+- Consultation calls to action.
+- Shared footer and reusable page sections.
 
-- Sticky navigation
-- Reusable page sections and components
-- Portfolio and project presentation
-- Service and team information
-- Editorial blog layouts
-- Testimonials and FAQs
-- Contact and enquiry forms
-- Newsletter section
-- Mega footer
-- Breadcrumbs and pagination
-- Subtle animations and interaction feedback
+## Screenshots
 
-## Responsive Experience
+The following screenshots show the website's page designs and visual direction.
 
-Designed to adapt across:
+### Homepage
+![Studio Aurea Homepage](Studio-Aurea-Homepage.png)
 
-- Desktop
-- Tablet
-- Mobile
+### About
+![Studio Aurea About](Studio-Aurea-About.png)
 
-The layouts aim to preserve readability, visual hierarchy, and usability across screen sizes.
+### Services
+![Studio Aurea Services](Studio-Aurea-About-services.png)
 
-## Technology & Tools
+### Portfolio
+![Studio Aurea Portfolio](Studio-Aurea-portfolio.png)
 
-To be updated with the final project stack and tools used.
+### Our Process
+![Studio Aurea Process](Studio-Aurea-process.png)
+
+### Testimonials
+![Studio Aurea Testimonials](Studio-Aurea-testimonials.png)
+
+### Blog
+![Studio Aurea Blog](Studio-Aurea-blog.png)
+
+### Contact
+![Studio Aurea Contact](Studio-Aurea-contact.png)
+
+### Additional Page Designs
+- Portfolio project detail: `Studio-Aurea-portfolio_modern-minimal-home...`
+- Blog article detail: `Studio-Aurea-blog_interior-design-trends-2024...`
+
+## Design and Development Approach
+
+The website is structured around a shared design system rather than treating every page as a separate design.
+
+The approach focuses on:
+
+- Establishing consistent typography, colours, spacing and visual hierarchy.
+- Reusing common navigation, footer, buttons, cards and content sections.
+- Maintaining a consistent visual language across all pages.
+- Creating responsive layouts for desktop, tablet and mobile.
+- Keeping the structure maintainable as additional pages are introduced.
+
+## Technology
+
+- React
+- Tailwind CSS
+- JavaScript / TypeScript
+- Figma
+- Lovable (AI-assisted development)
 
 ## Project Status
 
-The initial 10-page website and shared design system are the current project scope. Book Consultation and 404 pages are planned additions.
+The initial 10-page website scope is the current design and development focus. Book Consultation and 404 are planned for a later stage.
 
-## Credits
+This is a demonstration project. Any enquiry, booking, CMS or other backend-dependent functionality should be considered illustrative unless explicitly connected and tested.
 
-Website concept and implementation developed as a portfolio project using Lovable.
+## Future Improvements
 
+- Complete the Book Consultation page.
+- Add a custom 404 page.
+- Connect enquiry and consultation forms to a backend.
+- Introduce CMS-based project and blog management.
+- Further refine responsive behaviour and accessibility.
+- Optimise images and loading performance.
+
+---
+
+**Studio Aurea** — Thoughtful spaces. Timeless design.
